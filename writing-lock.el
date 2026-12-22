@@ -163,7 +163,7 @@
   (force-mode-line-update))
 
 ;;; Make a minor mode.
-
+;;;###autoload
 (define-minor-mode writing-lock-mode
   "Protect existing writing while allowing append-only insertion.
 
